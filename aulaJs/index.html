@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript </title>
+    <!--CSS externo-->
+    <link rel="stylesheet" href="style.css">
+    <!--CSS interno-->
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <h1 onmouseover="alert('vc')">Aula de JavaScript</h1>
+    <input type="button" value="Click aqui" onclick="alert('Olá você me clicou!!')">
+    <input type="button" value="chama função" onclick="mensagem()">
+
+    <!--Script Interno-->
+    <script>
+        function mensagem(){
+            alert('chega de aula hoje');
+        }
+    
+        let carro = {
+            tipo: "Fiat",
+            modelo: "500",
+            cor: "branco"
+        }
+
+        let carro1 = {
+            tipo: "Fiat",
+            modelo: "Palio",
+            cor: "verde"
+        }
+
+        console.log(carro.modelo);
+        console.log(carro1.modelo);
+
+        carro.ano = 1969;
+
+        console.log(carro);
+
+        /*notas = new Array(5);
+        notas[0] = 7;
+        notas[1] = 9;
+        notas[2] = 10;
+        notas[3] = 5;
+        notas[4] = 2;
+
+        console.log(notas);
+        console.log(notas[0]);
+        console.log(notas[1]);
+        console.log(notas[2]);
+        console.log(notas[3]);
+        console.log(notas[4]);
+
+        if(notas[0] === 7){
+            debugger;
+        }
+
+        nomes = ['Marcelo', 'Petri', 'João'];
+        console.log(nomes);
+
+       //For
+       for(i=0; i<5; i++){
+            console.log('loop: ', i);
+       }
+
+       //While
+       i=0;
+       while(i<5){
+            console.log('loop 2: ', i);
+            i++;
+       }*/
+
+       /*function soma(n1, n2) {
+            let numero1 = n1;
+            let numero2 = n2;
+
+            let soma = numero1 + numero2;
+            return soma;
+        }
+
+        console.log('Soma: ', soma(10,20));
+  
+        let retornAlert = alert('Teste de calculadora');
+        console.log('Alert: ', retornAlert);
+        let retornPrompt = prompt('Digite um número: ');
+        console.log('Prompt: ', retornPrompt);
+        let retornoConfirm = confirm('Janela de confirmação');
+        console.log('Confirm: ', retornoConfirm);*/
+
+    </script>
+    <!-- Script externo-->
+    <script sr="script.js"></script>
+</body>
+
+</html>

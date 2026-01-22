@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício DOM</title>
+</head>
+<body>
+    <h1 id="titulo">Olá, mundo!</h1>
+    <p class="texto">Este é o primeiro parágrafo.</p>
+    <p class="texto">Este é o segundo parágrafo.</p>
+    <p class="texto">Este é o segundo parágrafo.</p>
+    <div id="novaDiv"></div>
+    <input type="text" id="nome">
+
+    <a id="link" href="https://google.com.br">GOOGLE</a>
+
+    <script>
+        // Selecionando o elemento h1 e alterando o texto
+        let titulo = document.getElementById('titulo');
+        titulo.innerText = 'Bem vindo ao meu site!';
+
+        // Selecionando os elementos com classe texto e alterar cor
+        let textos = document.getElementsByClassName('texto');
+        textos[0].style.color = 'blue';
+        textos[1].style.color = 'red';
+        textos[1].style.backgroundColor = 'yellow';
+
+        // Selecionando o primeiro paragrafo e alterar texto
+        let primeiroParagrafo = document.querySelector('.texto');
+        primeiroParagrafo.innerText = 'Este é um novo texto';
+
+        // Selecionando todos os paragrafos e mostrar a quantidade
+        let todosParagrafos = document.querySelectorAll('p');
+        console.log(`Quantidade de paragrafos: ${todosParagrafos.length}`);
+
+        // Alterar texto na div
+        let novoParagrafo = document.createElement('p');
+        novoParagrafo.innerHTML = "<i>Novo paragrafo criado dinamicamente</i>";
+
+        let novaDiv = document.getElementById('novaDiv');
+        novaDiv.appendChild(novoParagrafo);
+
+        // Atribuir informação do formulário
+        let nome = document.getElementById('nome');
+        nome.value = 'Marcelo Petri';
+
+        let link = document.getElementById('link');
+        link.setAttribute('href', 'https://www.mercadolivre.com.br');
+
+
+
+    </script>
+</body>
+</html>

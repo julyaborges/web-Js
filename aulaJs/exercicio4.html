@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 04</title>
+</head>
+<body>
+    <h1>Farmácia JS</h1>
+
+    <form action="">
+        <label for="">Medicamento: </label>
+        <input type="text" id="medicamento"><br><br>
+
+        <label for="preco">Preço R$:</label>
+        <input type="text" id="preco"><br><br>
+
+        <input type="button" id="botao" value="Mostrar Promoção:"><br><br>
+
+        <span id="msgPromocao"></span><br><br>
+        <span id="msgValor"></span>
+    </form>
+
+    <script>
+
+        let botao = document.querySelector('#botao');
+        botao.addEventListener('click', function(){
+            let medicamento = document.querySelector('#medicamento').value;
+            let preco = parseFloat(document.querySelector('#preco').value);
+
+            let valor = Math.trunc(preco + preco).toFixed(2);
+
+            let msgPromocao = document.querySelector('#msgPromocao');
+            let msgValor = document.querySelector('#msgValor');
+
+            msgPromocao.innerText = `Promoção de ${medicamento}`;
+            msgValor.innerText = `Leve 2 por apenas R$: ${valor}`;
+
+        });
+    </script>
+</body>
+</html>

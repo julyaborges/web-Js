@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        function soma(n1, n2) {
+            return n1 + n2;
+        }
+
+        function subtracao(n1, n2) {
+            return n1 - n2;
+        }
+
+        function divisao(n1, n2) {
+           return n1 / n2;
+        }
+
+        function multiplicacao(n1, n2) {
+           return n1 * n2;
+        }
+
+        alert('-- CALCULADORA --');
+        let retornNum1 = Number(prompt('Digite o primeiro número: '));
+        let retornOpe = prompt('Digite um operador: ');
+        let retornNum2 = Number(prompt('Digite o segundo número: '));
+
+        if(retornOpe == '+'){
+            alert('Resultado: ' + soma(retornNum1, retornNum2));
+        }else if(retornOpe == '-'){
+            alert('Resultado: ' + subtracao(retornNum1, retornNum2));
+        }else if(retornOpe == '/'){
+            alert('Resultado: ' + divisao(retornNum1, retornNum2));
+        }else if(retornOpe == '*'){
+            alert('Resultado: ' + multiplicacao(retornNum1, retornNum2));
+        }else{
+            alert('Operador inválido!');
+        }
+        
+    </script>
+</body>
+</html>

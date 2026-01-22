@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 05</title>
+</head>
+<body>
+    <h1>Lan House JS</h1>
+
+    <form action="">
+        <label for="">Valor por 15 min de uso R$:</label>
+        <input type="text" id="valor"><br><br>
+
+        <label for="tempo">Tempo de Uso do Cliente:</label>
+        <input type="text" id="tempo"><br><br>
+
+        <input type="button" id="botao" value="Calcular Valor a Pagar"><br><br>
+
+        <span id="msgValor"></span>
+    </form>
+
+    <script>
+
+        let botao = document.querySelector('#botao');
+        botao.addEventListener('click', function(){
+            let valor = Number(document.querySelector('#valor').value);
+            let tempo = Number(document.querySelector('#tempo').value);
+
+            let preco = (tempo / 15) * valor;
+
+            if(preco % 1 !== 0){
+                preco += valor;
+            }
+
+            let msgValor = document.querySelector('#msgValor');
+
+            msgValor.innerText = `Valor a pagar R$: ${Math.trunc(preco).toFixed(2)}`;
+
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 03</title>
+</head>
+<body>
+    <h1>Restaurante JS</h1>
+
+    <form action="">
+        <label for="">Buffet por Quilo R$:</label>
+        <input type="text" id="quilo"><br><br>
+
+        <label for="preco">Consumo do Cliente (gr):</label>
+        <input type="text" id="consumo"><br><br>
+
+        <input type="button" id="botao" value="Calcular Preço"><br><br>
+
+        <span id="msgValor"></span>
+    </form>
+
+    <script>
+
+        let botao = document.querySelector('#botao');
+        botao.addEventListener('click', function(){
+            let quilo = Number(document.querySelector('#quilo').value);
+            let consumo = Number(document.querySelector('#consumo').value);
+
+            let valor = parseFloat((consumo / 1000) * quilo);
+
+            let msgValor = document.querySelector('#msgValor');
+
+            msgValor.innerText = `Valor a pagar: R$ ${valor}`;
+
+        });
+    </script>
+</body>
+</html>

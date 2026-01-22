@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+
+<body>
+
+    <h1 id="titulo">Título</h1>
+
+    <p class="paragrafo">this is paragrafo</p>
+
+    <h2>Subtitulo</h2>
+
+    <!--Script interno-->
+    <script>
+        // Pelo ID
+        let titulo = document.getElementById('titulo');
+        titulo.innerText = 'xxxxx';
+        console.log(titulo);
+
+        // Pela classe pode haver mais de um elemento
+        let paragrafo = document.getElementsByClassName('paragrafo')[0];
+        paragrafo.innerText = 'this is paragrafo in english';
+        console.log(paragrafo);
+
+        //Pelo nome da tag
+        let subtitulo = document.getElementsByTagName('h2')[0];
+        subtitulo.innerText = 'Novo subtitulo';
+        
+        let subtitulo1 = document.querySelector('#titulo');
+        let subtitulo2 = document.querySelector('.titulo');
+        let subtitulo3 = document.querySelector('h1');
+
+        let paragrafos = document.querySelectorAll('p');
+
+    </script>
+</body>
+
+</html>
